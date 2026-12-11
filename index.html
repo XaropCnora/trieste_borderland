@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Presnitz: how a pastry becomes heritage</title>
+  <meta name="description" content="An interactive investigation into Presnitz, a spiral pastry from Trieste, and the stories told about it.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#about">Skip to the content</a>
+
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Trieste Borderlands, back to top"><img src="images/logo-trieste-borderlands.png" alt="Trieste Borderlands"></a>
+    <nav aria-label="Sections">
+      <a href="#explore" data-nav="explore">Explore</a>
+      <a href="#build" data-nav="build">Build</a>
+      <a href="#compare" data-nav="compare">Compare</a>
+      <a href="#reflect" data-nav="reflect">Reflect</a>
+      <a href="#sources" data-nav="sources">Sources</a>
+    </nav>
+    <div class="progress" id="progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ Hero ============ -->
+    <section class="hero">
+      <div class="hero-red">
+        <h1>Presnitz</h1>
+        <p class="hero-tag" id="hero-tag"></p>
+        <a class="btn btn-white" href="#explore">Start exploring</a>
+        <p class="hero-note" id="hero-note"></p>
+      </div>
+      <div class="hero-photo" role="img" aria-label="Two spiral presnitz pastries on a blue and white plate"></div>
+    </section>
+
+    <!-- ============ Introduction ============ -->
+    <section class="intro" id="about">
+      <div class="wrap">
+        <p class="lead" id="intro-description"></p>
+
+        <div class="two">
+          <div>
+            <h2>The question</h2>
+            <p id="intro-text"></p>
+            <ul class="plain" id="intro-questions"></ul>
+          </div>
+          <div>
+            <h2 id="frames-title"></h2>
+            <div id="frames"></div>
+          </div>
+        </div>
+
+        <h2 class="spaced">How it works</h2>
+        <ol class="how" id="how"></ol>
+
+        <h2 class="spaced">Reading the evidence</h2>
+        <p class="narrow">Every statement on this page carries a label, so you can tell what a source documents, what a narrative retells, and what still needs checking.</p>
+        <div id="evidence-key"></div>
+      </div>
+    </section>
+
+    <!-- ============ 1. Explore ============ -->
+    <section class="part" id="explore">
+      <div class="part-band">
+        <div class="wrap part-head">
+          <span class="part-no" aria-hidden="true">1</span>
+          <div>
+            <h2>Explore the evidence</h2>
+            <p>Seven short chapters on what is known, what is told, and what is still open.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="chapter">
+        <div class="wrap chapter-head"><h3>The pastry</h3><p>Names, ingredients, technique, and the occasions it belongs to.</p></div>
+        <div class="scrolly" id="sc-pastry"><figure class="graphic"><div class="graphic-frame"></div></figure><div class="steps"></div></div>
+      </div>
+
+      <div class="chapter">
+        <div class="wrap chapter-head"><h3>Places</h3><p>Five overlapping geographical and cultural contexts.</p></div>
+        <div class="scrolly" id="sc-places"><figure class="graphic"><div class="graphic-frame"></div></figure><div class="steps"></div></div>
+      </div>
+
+      <div class="chapter">
+        <div class="wrap chapter-head"><h3>Timeline</h3><p>Documented events, retold stories, and scholarship, kept apart.</p></div>
+        <div class="scrolly" id="sc-timeline"><figure class="graphic"><div class="graphic-frame"></div></figure><div class="steps"></div></div>
+      </div>
+
+      <div class="chapter">
+        <div class="wrap chapter-head"><h3>Layers of meaning</h3><p id="layers-intro"></p></div>
+        <div class="scrolly" id="sc-layers"><figure class="graphic"><div class="graphic-frame"></div></figure><div class="steps"></div></div>
+      </div>
+
+      <div class="chapter">
+        <div class="wrap chapter-head"><h3>Evidence archive</h3><p>Eight sources, each with what it can and cannot show.</p></div>
+        <div class="scrolly" id="sc-sources"><figure class="graphic"><div class="graphic-frame"></div></figure><div class="steps"></div></div>
+      </div>
+
+      <div class="chapter">
+        <div class="wrap chapter-head"><h3>Claims and interpretations</h3><p id="claims-intro"></p></div>
+        <div class="scrolly" id="sc-claims"><figure class="graphic"><div class="graphic-frame"></div></figure><div class="steps"></div></div>
+      </div>
+
+      <div class="chapter">
+        <div class="wrap chapter-head"><h3>Who takes part</h3><p id="actors-intro"></p></div>
+        <div class="wrap">
+          <div id="actors-diagram"></div>
+          <div class="table-wrap"><table class="actors" id="actors-table"></table></div>
+          <h4 class="spaced">Eight processes of heritagization</h4>
+          <div class="proc" id="processes"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 2. Build ============ -->
+    <section class="part" id="build">
+      <div class="part-band">
+        <div class="wrap part-head">
+          <span class="part-no" aria-hidden="true">2</span>
+          <div>
+            <h2>Build a tradition</h2>
+            <p>Choose the evidence you would put in your own account of Presnitz.</p>
+          </div>
+        </div>
+      </div>
+      <div class="wrap build-intro" id="build-intro"></div>
+      <div id="build-ui"></div>
+      <div class="wrap"><div id="narrative-out" tabindex="-1"></div></div>
+    </section>
+
+    <!-- ============ 3. Compare ============ -->
+    <section class="part" id="compare">
+      <div class="part-band">
+        <div class="wrap part-head">
+          <span class="part-no" aria-hidden="true">3</span>
+          <div>
+            <h2>Compare narratives</h2>
+            <p id="compare-intro"></p>
+          </div>
+        </div>
+      </div>
+      <p class="wrap closest" id="compare-closest" hidden></p>
+      <div class="scrolly" id="sc-compare"><figure class="graphic"><div class="graphic-frame"></div></figure><div class="steps"></div></div>
+    </section>
+
+    <!-- ============ 4. Reflect ============ -->
+    <section class="part" id="reflect">
+      <div class="part-band">
+        <div class="wrap part-head">
+          <span class="part-no" aria-hidden="true">4</span>
+          <div>
+            <h2>Reflect on your choices</h2>
+            <p id="reflect-intro"></p>
+          </div>
+        </div>
+      </div>
+      <div class="wrap">
+        <div id="reflect-out" aria-live="polite"></div>
+        <h3 class="spaced">Questions to take with you</h3>
+        <ul class="questions" id="reflect-questions"></ul>
+        <div class="objective" id="objective"></div>
+      </div>
+    </section>
+
+    <!-- ============ Sources and bibliography ============ -->
+    <section class="biblio" id="sources">
+      <div class="wrap">
+        <h2>Sources and further reading</h2>
+        <div id="biblio-out"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Prototype built from a preliminary research dossier. Content in progress.</p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/scrolly.js"></script>
+  <script src="js/visuals.js"></script>
+  <script src="js/tradition.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
